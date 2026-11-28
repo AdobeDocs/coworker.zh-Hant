@@ -45,7 +45,7 @@ ht-degree: 0%
 - 計畫與現有CJA部署和獨立Content Analytics實作有何不同。
 - 如何追蹤進度、修訂假設，以及將實作任務匯出為CSV和Jira。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508620/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508678/?captions=chi_hant&learn=on&enablevpops)
 
 ## 將Content Analytics新增至現有的CJA部署
 
