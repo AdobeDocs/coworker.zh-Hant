@@ -48,7 +48,7 @@ ht-degree: 1%
 
 ## 從AA到CJA的逐步計劃開始
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508686/?captions=chi_hant&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >
