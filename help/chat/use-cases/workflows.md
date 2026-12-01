@@ -4,9 +4,9 @@ title: 同事聊天工作流程
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 0089deb08fffb7ff7318d3b8ad0d89d465999793
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '9483'
+source-wordcount: '9536'
 ht-degree: 6%
 ---
 # 同事聊天工作流程 {#use-cases}
@@ -176,7 +176,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 | [建立內容簡介](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 將核准的行銷活動方向轉換為優惠方案、色調、關鍵訊息、頻道、地區設定、變體和所需內容的需求。 | `content-brief` | Adobe Journey Optimizer (AJO) | 「將這份簡訊變成給失效美國訂閱者的溫暖回傳電子郵件撰寫需求：截至週日優惠20%，以CTR為KPI。」 |
 | [產生影像](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 建立或轉換核准版位的Campaign視覺效果，包括主圖影像、裁切、覆蓋、變體和已簽署的資產。 | `generate-image` | Adobe Journey Optimizer (AJO) | 「使用核准的品牌方向產生此春季銷售電子郵件的優質主圖影像。」 |
 | [儲存頻道內容](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 將核准的行銷活動內容儲存為草稿資產，或填寫到AJO或其他支援的動作解決方案的來源範本中。 | `save-channel-content` | Adobe Journey Optimizer (AJO) | 「將核准的內容填入來源範本，並準備進行檢閱。」 |
-| [修訂並重新產生內容](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 將已確認的變更套用至現有的行銷活動內容，包括措辭、語調、翻譯、主旨列、行動號召和檢閱發現。 | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | 「保持已核准的優惠方案和CTA，同時讓語氣升溫。」 |
+| [修訂並重新產生內容](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | 將已確認的變更套用至現有的行銷活動內容，包括用詞、語調、翻譯、主旨行、行動號召及檢閱結果。 | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | 「保持已核准的優惠方案和CTA，同時讓語氣升溫。」 |
 
 **相關資訊**
 
@@ -308,6 +308,8 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 **相關資訊**
 
 * [開始使用Adobe Campaign](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/get-started){target="_blank"}提供Adobe Campaign v8的概述。
+* [使用AI](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}提供Adobe Campaign v8中同事和可用技能的概觀。
+* [在Campaign Web中使用AI](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}說明如何從Campaign Web開啟Co-worker，並列出建議的提示。
 
 ## 最佳化
 
