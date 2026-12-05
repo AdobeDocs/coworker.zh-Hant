@@ -308,8 +308,8 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 **相關資訊**
 
 * [開始使用Adobe Campaign](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/get-started){target="_blank"}提供Adobe Campaign v8的概述。
-* [使用AI](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}提供Adobe Campaign v8中同事和可用技能的概觀。
-* [在Campaign Web中使用AI](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}說明如何從Campaign Web開啟Co-worker，並列出建議的提示。
+* [使用AI](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/ai-features){target="_blank"}提供Adobe Campaign v8中同事和可用技能的概觀。
+* [在Campaign Web中使用AI](https://experienceleague.adobe.com/zh-hant/docs/campaign-web/v8/start/ai-features){target="_blank"}說明如何從Campaign Web開啟Co-worker，並列出建議的提示。
 
 ## 最佳化
 
