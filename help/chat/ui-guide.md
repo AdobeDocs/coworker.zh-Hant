@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 3%
 ---
 # 開始使用同事聊天 {#ui-guide}
@@ -264,10 +264,12 @@ Marketplace是外掛程式的登入，您可以從中瀏覽及安裝。 在&#x20
 
 ### 管理記憶體
 
-記憶體可讓「同事聊天」記住您在不同交談中的偏好設定，因此回應會隨著時間而保持相關性。 使用&#x200B;**[!UICONTROL 記憶體]**&#x200B;索引標籤來控制它保留的內容。
+明確要求Co-worker Chat記住受支援的專業偏好設定和工作中的預設值。 同事會在後續交談中相關時，自動套用已儲存的偏好設定。
 
-1. 按一下[自訂]頁面上的&#x200B;**[!UICONTROL 記憶體]**。
-1. 開啟&#x200B;**[!UICONTROL 啟用記憶體]**。 關閉此功能可停止跨工作階段記憶同事聊天。
-1. 在&#x200B;**[!UICONTROL 已儲存的偏好設定]**&#x200B;下，檢閱已儲存的同事聊天。 您可以編輯、刪除或檢查每個專案，並依類別篩選專案。
-1. 使用&#x200B;**[!UICONTROL 儲存的記憶記錄]**&#x200B;檢視記憶變更的時間表。
+移至&#x200B;**[!UICONTROL 自訂]** > **[!UICONTROL 記憶體]**&#x200B;檢視儲存的記憶體、刪除記憶體，或停用使用者層級的記憶體。
 
+若要編輯偏好設定，請要求「同事聊天」在聊天中更新它。
+
+如需支援的範例和範圍界限，請參閱[協同背景中的記憶體](/help/customizations/memory/what-is-memory.md)。
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

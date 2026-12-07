@@ -4,9 +4,9 @@ description: 透過簡單的語言向同事詢問您的內容（從一般到具�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -36,7 +36,7 @@ ht-degree: 2%
 
 1. 登入同事。
 
-1. 選取&#x200B;**[!UICONTROL 新增聊天]**。
+1. Select **[!UICONTROL 新聊天]**。
 
 1. 在文字欄位中，提出有關您內容的問題。 例如：
 
@@ -121,7 +121,7 @@ Content Analytics追蹤兩種內容：資產和體驗。 每個報表都有各�
 * 命名您要分析的量度和日期範圍，例如上一季的收入。
 * 指定您要比較的區段、對象或管道。
 * 當您想知道內容表現為何時，請詢問內容屬性，例如影像、主題或訊息，而不是個別檔案。
-* 如果您一律分析相同的資料檢視，請將您偏好的資料檢視新增至「同事聊天」記憶體。 請參閱[在記憶體](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)中新增資料檢視或報表套裝偏好設定。
+* 明確要求「同事聊天」記住您的預設資料檢視。 請參閱[儲存報表預設值](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)。
 
 ## 後續步驟
 

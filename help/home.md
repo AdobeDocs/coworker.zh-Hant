@@ -4,9 +4,9 @@ description: 瞭解Adobe CX Enterprise Coworker，這是AI支援的團隊成員�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 0400523f673d561b8c30d90ada92b0fc03765f37
 workflow-type: tm+mt
-source-wordcount: '1372'
+source-wordcount: '1374'
 ht-degree: 16%
 ---
 # CX Enterprise Coworker概觀 {#overview}
@@ -25,7 +25,7 @@ Co-worker是為執行複雜、跨職能客戶體驗工作流程的組織所建�
 * **技能：**&#x200B;使用純Markdown格式的可重複使用教戰手冊，以執行常見的客戶體驗工作。
 * **MCP聯結器：**&#x200B;使用內建聯結器或您自己的聯結器，透過控管存取跨Adobe和外部系統運作。
 * **治理：**&#x200B;透過核准門檻保持控制、從您的Adobe組織繼承的許可權、執行動作前的檢查以及稽核軌跡。
-* **記憶體：**&#x200B;跨工作階段（從組織規則到您的個人偏好設定）套用偏好設定、決定和修正。
+* **記憶體：**&#x200B;明確儲存支援的專業喜好設定與運作中的預設值，然後當這些喜好設定與對話相關時自動套用。
 * **Collaboration （僅限同事專案）：**&#x200B;將每個利害關係人保留在一個專案執行緒中，將稽核、核准和代理程式輸出從簡報到啟動的工作連結。
 
 ## 選擇體驗

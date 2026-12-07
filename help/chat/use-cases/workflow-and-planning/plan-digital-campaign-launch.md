@@ -11,18 +11,15 @@ role:
   - Leader
 level: Beginner
 doc-type: Tutorial
-duration: 262
 jira: UGP-22688
-source-git-commit: 2d4922c334bcc2ec93dec46098a9c021623034ad
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '711'
+source-wordcount: '668'
 ht-degree: 0%
 ---
 # 使用[!DNL Coworker]規劃數位行銷活動啟動
 
-為新屬性規劃數位發佈通常表示吸引分析、受眾、創意和網站團隊的工作可能需要數週。 在這段影片中，瞭解Adobe Enterprise Co-worker如何規劃透過單一交談在邁阿密推出新屬性的數位推出。 同事瞭解第一則訊息的目標和歷史記錄，將第一方Experience Platform資料與Semrush的即時市場情報相結合，然後建立對象、客戶歷程、內容實驗及登陸頁面，同時治理、同意和業務規則在有需要時保持有效。
-
->[!VIDEO](https://video.tv.adobe.com/v/3503882?captions=chi_hant&learn=on)
+為新屬性規劃數位發佈通常表示協調分析、受眾、創意和網頁團隊。 透過一次交談瞭解Adobe CX Enterprise Coworker如何為邁阿密的新屬性規劃數位發佈。 結合Experience Platform資料與來自[!DNL SEMrush]的市場智慧，以建立對象、歷程、內容實驗及登陸頁面。 在整個啟動過程中妥善儲存治理、同意、商業規則和人員審查。
 
 ## 排定您一天的優先順序並闡明目標
 
@@ -72,13 +69,13 @@ ht-degree: 0%
 * 產生建議並設定具有兩個變體的實驗 — 變體A （理性）和變體B （情感）。
 * 在Journey Optimizer中設定所有專案，然後在Adobe Experience Manager中建置優惠方案登陸頁面。
 
-## 使用長期記憶體測量結果
+## 測量行銷活動結果 {#measure-results-with-long-term-memory}
 
-上市後數週，Co-worker會使用長期記憶體檢查行銷活動的執行方式：
+上市幾週後，請返回行銷活動對話以檢視行銷活動的績效。
 
-* 針對交談中先前提供的相同基準促銷活動測量結果，確保不會遺失對話串。
-* 可讓您執行複雜的多系統啟動，同時治理和業務規則持續有效。
-* 讓人力審查在必要時隨處可用，並在Adobe Workfront中將工作標籤為完成。
+提供分析所需的行銷活動和基準詳細資訊。 儲存的記憶體偏好設定不會保留整個行銷活動工作流程或自動監視其效能。
+
+如需已儲存的偏好設定和交談記錄的區別，請參閱[同事的記憶體](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history)。
 
 ## 為什麼同事對B2C行銷很重要
 
