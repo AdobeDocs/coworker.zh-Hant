@@ -23,4 +23,4 @@ ht-degree: 0%
 
 瞭解如何使用CX Enterprise Coworker透過自然對話，在Adobe Campaign v8中將行銷活動簡報轉換為捨棄的購物車對象。 在此影片中，調整目標定位規則，使用設定檔範例和條件劃分驗證結果，然後核准對象建立並檢閱Campaign中產生的工作流程。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509283/?captions=chi_hant&learn=on)
