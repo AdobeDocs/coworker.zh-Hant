@@ -3,13 +3,12 @@ audience: user
 user-guide-title: CX Enterprise Coworker
 user-guide-description: 瞭解Adobe CX Enterprise Coworker，這是AI支援的團隊成員，可讓您組織中的客戶體驗和行銷工作流程自動化。
 description: 瞭解CX Enterprise中的AI工具。 在CX Enterprise中使用AI來改善您的產品知識並獲得操作見解。
-solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-dummy: true
-source-git-commit: 012a9027de4dc557fcf66bd8454aef1859007150
+autotag-review: '2026-12-07T23:10:33.149Z'
+source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '418'
 ht-degree: 20%
 ---
 
@@ -62,6 +61,7 @@ ht-degree: 20%
       - [評估平台運作狀況並建置對象](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [從構思到可啟動的受眾](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
       - [為什麼我的對象人數激增/下降？](./chat/use-cases/audiences/why-your-audience-size-changed.md)
+      - [建置及驗證Adobe Campaign v8對象](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - 歷程 {#journeys}
       - [使用自然語言建立歷程](./chat/use-cases/journeys/create-journey-from-natural-language.md)
       - [從影像建立歷程](./chat/use-cases/journeys/create-journey-from-image.md)
