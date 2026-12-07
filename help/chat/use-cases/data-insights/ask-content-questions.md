@@ -4,9 +4,9 @@ description: 透過簡單的語言向同事詢問您的內容（從一般到具�
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -30,13 +30,13 @@ ht-degree: 2%
 
 * 同事聊天已連線至您的Customer Journey Analytics資料檢視。 請參閱[開始使用同事聊天](/help/chat/use-cases/data-insights/analytics-chat.md)分析資料。
 * 檢視對您要分析之資料檢視的存取權。 同事聊天會從Customer Journey Analytics繼承您的許可權。
-* 為Content Analytics設定的資料檢視。 請參閱Customer Journey Analytics指南中的[設定Content Analytics](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/content-analytics/configuration/configuration)。
+* 為Content Analytics設定的資料檢視。 請參閱Customer Journey Analytics指南中的[設定Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/configuration/configuration)。
 
 ## 提出內容問題
 
 1. 登入同事。
 
-1. 選取&#x200B;**[!UICONTROL 新增聊天]**。
+1. Select **[!UICONTROL 新聊天]**。
 
 1. 在文字欄位中，提出有關您內容的問題。 例如：
 
@@ -93,11 +93,11 @@ Content Analytics追蹤兩種內容：資產和體驗。 每個報表都有各�
 * **體驗ID：**&#x200B;當您詢問特定頁面時，會依識別該頁面的內容體驗ID來篩選技能。
 * **AI產生的屬性：**&#x200B;每個資產和體驗都由屬性描述，例如攝影風格、色彩、色調和說服策略。 此技能會使用這些屬性來解釋內容表現良好的原因，而不只是哪些內容表現良好。
 
-如需完整的元件清單，請參閱Customer Journey Analytics指南中的[Content Analytics元件](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/content-analytics/report/components)。
+如需完整的元件清單，請參閱Customer Journey Analytics指南中的[Content Analytics元件](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/report/components)。
 
 ### 歸因
 
-此技能會選擇適合您問題的歸因模型。 例如，有關影像點選的問題與有關該影像貢獻了多少收入的問題有不同的回答。 如需詳細資訊，請參閱Customer Journey Analytics指南中的[歸因模型](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models)。
+此技能會選擇適合您問題的歸因模型。 例如，有關影像點選的問題與有關該影像貢獻了多少收入的問題有不同的回答。 如需詳細資訊，請參閱Customer Journey Analytics指南中的[歸因模型](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models)。
 
 ### 常見分析和工作流程
 
@@ -121,7 +121,7 @@ Content Analytics追蹤兩種內容：資產和體驗。 每個報表都有各�
 * 命名您要分析的量度和日期範圍，例如上一季的收入。
 * 指定您要比較的區段、對象或管道。
 * 當您想知道內容表現為何時，請詢問內容屬性，例如影像、主題或訊息，而不是個別檔案。
-* 如果您一律分析相同的資料檢視，請將您偏好的資料檢視新增至「同事聊天」記憶體。 請參閱[在記憶體](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)中新增資料檢視或報表套裝偏好設定。
+* 明確要求「同事聊天」記住您的預設資料檢視。 請參閱[儲存報表預設值](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory)。
 
 ## 後續步驟
 

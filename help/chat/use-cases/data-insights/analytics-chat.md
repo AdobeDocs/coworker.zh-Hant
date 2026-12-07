@@ -4,14 +4,14 @@ description: 設定Adobe CX Enterprise Coworker Chat以分析Customer Journey An
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # 開始使用同事聊天分析資料
 
-設定Adobe CX Enterprise Coworker Chat以分析您的Customer Journey Analytics資料檢視或Adobe Analytics報表套裝，然後遵循運作範例。 如需使用同事聊天所能進行的概述，包括使用案例、技巧和最佳實務，請參閱[使用同事聊天分析資料](/help/chat/use-cases/data-insights/analytics-overview.md)。 若要改用Customer Journey Analytics Analysis Workspace中聊天面板中的同事，請參閱Customer Journey Analytics指南中的[使用同事的產品內體驗](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-workspace/coworker)。
+設定Adobe CX Enterprise Coworker Chat以分析您的Customer Journey Analytics資料檢視或Adobe Analytics報表套裝，然後遵循運作範例。 如需使用同事聊天所能進行的概述，包括使用案例、技巧和最佳實務，請參閱[使用同事聊天分析資料](/help/chat/use-cases/data-insights/analytics-overview.md)。 若要改用Customer Journey Analytics Analysis Workspace中聊天面板中的同事，請參閱Customer Journey Analytics指南中的[使用同事的產品內體驗](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/coworker)。
 
 開始之前，請先瞭解同事聊天介面和自訂選項，然後確定同事已連線至Customer Journey Analytics或Adobe Analytics以及相關資料檢視或報表套裝。
 
@@ -42,7 +42,7 @@ ht-degree: 4%
 
 1. 在Co-worker中，選取左側邊欄中的&#x200B;[!UICONTROL **自訂**]。
 
-1. 選取&#x200B;[!UICONTROL **整合**]&#x200B;索引標籤，然後確定您的連線伺服器清單中有&#x200B;[!UICONTROL **cja-mcp**]&#x200B;和&#x200B;[!UICONTROL **aa-mcp**]。
+1. 在&#x200B;[!UICONTROL **整合**]&#x200B;索引標籤中Select，然後確定您的連線伺服器清單中有&#x200B;[!UICONTROL **cja-mcp**]&#x200B;和&#x200B;[!UICONTROL **aa-mcp**]。
 
    使用搜尋欄位來快速篩選可用整合的清單。
 
@@ -60,7 +60,7 @@ ht-degree: 4%
 
 ### 決定您要使用哪些資料檢視或報表套裝
 
-告訴同事您要回答的問題型別，並詢問您有權存取提供該資訊的資料檢視或報表套裝。 您也可以[將資料檢視或報表套裝設定為記憶體中的偏好設定](#add-a-data-view-or-report-suite-preference-in-memory)。
+告訴同事您要回答的問題型別，並詢問您有權存取提供該資訊的資料檢視或報表套裝。 您也可以[將報表預設值儲存在記憶體](#add-a-data-view-or-report-suite-preference-in-memory)中。
 
 **您：**
 
@@ -94,15 +94,15 @@ ht-degree: 4%
 
 >[!ENDSHADEBOX]
 
-### 在記憶體中新增資料檢視或報表套裝偏好設定
+### 儲存報告預設值 {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Co-worker Chat包含記憶體功能，可讓您存取跨越所有聊天內容的資訊。 建議您將偏好的資料檢視或報表套裝新增為同事記憶體的偏好設定。
+明確要求Co-worker Chat記住您的預設資料檢視或報表套裝。 例如，要求它記住您的預設資料檢視為`Customer lifecycle`。
 
-1. 在「同事聊天」的左側導覽中，選取「記憶體」圖示。
+您也可以要求資料集、維度和篩選器的偏好設定。 Co-worker會評估每個請求的偏好設定是否有效。
 
-1. 在「記憶體」頁面的&#x200B;[!UICONTROL **儲存的偏好設定**]&#x200B;區段中，指定您希望「同事聊天」在聊天中使用的一或多個資料檢視或報表套裝。
+當同事儲存偏好設定時，在聊天中檢閱確認卡或通知。 同事會在後續交談中相關時，套用儲存的預設值。
 
-   左側邊欄中的![記憶體區段](../../assets/coworker-memory.png)
+儲存的偏好設定不會授與資料存取權或定義量度。 如需支援的偏好設定和排除專案，請參閱[同事中的記憶體](/help/customizations/memory/what-is-memory.md)。
 
 ## 範例：尋找客戶流失的位置
 
@@ -335,7 +335,7 @@ Co-worker建立視覺效果後，您可以在Analysis Workspace中開啟該視�
 
 1. （選用）與您選擇的任何人共用您的Workspace專案。
 
-   如需Analysis Workspace的詳細資訊，請參閱Customer Journey Analytics檔案中的[Analysis Workspace概觀](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-workspace/home)或Adobe Analytics檔案中的[Analysis Workspace概觀](https://experienceleague.adobe.com/zh-hant/docs/analytics/analyze/analysis-workspace/home)。
+   如需Analysis Workspace的詳細資訊，請參閱Customer Journey Analytics檔案中的[Analysis Workspace概觀](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-workspace/home)或Adobe Analytics檔案中的[Analysis Workspace概觀](https://experienceleague.adobe.com/en/docs/analytics/analyze/analysis-workspace/home)。
 
 ## 後續步驟
 
