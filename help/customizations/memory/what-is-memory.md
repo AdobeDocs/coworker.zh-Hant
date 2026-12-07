@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ ht-degree: 0%
 1. 當同事儲存、更新或移除記憶體時，在聊天中檢閱確認卡或通知。
 
 同事在儲存請求的偏好設定之前，會先評估其是否有效。
-
-## 不支援的記憶體內容 {#unsupported-memory-content}
-
-明確要求不會展開記憶體支援的內容。 下列內容不屬於此版本的記憶體範圍：
-
-| 內容 | 範例 |
-| --- | --- |
-| 商業規則或邏輯 | 將流失定義為閒置90天的業務。 |
-| 辭彙表或術語對應 | 從線上訂單到特定分析量度的對應。 |
-| 可重複使用的工作流程或程式 | 準備與發佈行銷活動報告的長期程式。 |
-
-將工作預設值與業務意義分開。 預設資料檢視可識別您通常工作的位置。 它不會定義量度、計算或術語對應。
 
 ## 交談中已儲存的偏好設定 {#saved-preferences-in-conversations}
 
