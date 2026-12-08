@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 08b78e73c4ae2442996a0c20f9b9ea628ece287f
+source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
 workflow-type: tm+mt
-source-wordcount: '1131'
+source-wordcount: '1321'
 ht-degree: 0%
 ---
 <!--
@@ -61,36 +61,58 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 1. 開啟設定檔功能表並選取&#x200B;**[!UICONTROL 管理員設定]**。
 1. Select **[!UICONTROL 積分]**。
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   **[!UICONTROL 信用額度]**&#x200B;頁面開啟時有兩個標籤： **[!UICONTROL 總覽]**&#x200B;和&#x200B;**[!UICONTROL 信用使用量]**。
 
-<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## 檢視信用使用情況 {#view-credit-usage}
 
 使用狀況檢視來監視組織和每個使用者的耗用量。 使用資料會在四小時內重新整理，因此最近的活動可能尚未顯示。
 
-1. 開啟信用管理。 如需指示，請參閱[開啟信用管理](#open-credit-management)。
-1. 檢閱組織摘要，其中顯示：
+1. [開啟信用管理](#open-credit-management)。
 
-   * **[!UICONTROL 已授權]：**&#x200B;合約中包含的積分。
-   * **[!UICONTROL 已使用]：**&#x200B;貴組織已使用的同事信用額度。
-   * **[!UICONTROL 可用]：**&#x200B;剩餘的積分（授權減去）。
-   * **[!UICONTROL 使用狀況%]：**&#x200B;您已使用的授權積分份額。
-   * **合約期間：**&#x200B;合約的開始與結束日期。
+   ![顯示合約使用量、選定期間使用量和使用量圖表的「積分」頁面。](./assets/credits-overview.png)
+
+1. Select **[!UICONTROL 總覽]**&#x200B;索引標籤。
+1. 從第一個下拉式功能表Select句點型別，例如&#x200B;**[!UICONTROL 月]**。
+1. 使用箭頭或第二個下拉式選單，在Select中指定句號。
+
+   所有日期均採用UTC格式。 頁面會顯示資料執行的日期。
+
+1. 檢閱&#x200B;**[!UICONTROL 合約使用量]**，顯示您在整個合約期間的使用量。
+
+   * 進度列會顯示合約銷退折讓總計中所使用的銷退折讓，例如，已使用40,000個銷退折讓中的3,297個(8%)，以及剩餘的銷退折讓。
+   * 狀態指標顯示您是否處於限制內，例如&#x200B;**[!UICONTROL 在限制內]**。
+   * 資料來源（**[!UICONTROL 授權使用情況]**）以及上次更新的日期和時間會顯示在進度列下方。
+
+1. 檢閱所選期間的摘要卡片。
+
+   * **[!UICONTROL 合約積分]**&#x200B;顯示合約中包含的積分，以及合約期間的開始與結束日期。
+   * **[!UICONTROL 已使用]**&#x200B;顯示所選期間使用的積分，並與上一個期間比較。
+   * **[!UICONTROL 剩餘]**&#x200B;顯示合約中剩餘的積分，以及所選期間的每日平均使用量。
 
    在您的授權開始日期週年日重設的已耗用積分。 未使用的積分不會結轉。
 
-   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+1. 檢閱使用圖表。
 
-1. 檢閱一段時間內的信用使用情況。 在每月和累計檢視之間切換，並選擇3、6或12個月的期間或自訂範圍。 累積檢視會顯示授權積分明細行，以便您檢視合約是否順利完成。
+   * **[!UICONTROL 累計使用量]**&#x200B;顯示所選期間使用的積分執行總數。
+   * **[!UICONTROL 每日使用量]**&#x200B;顯示所選期間每天使用的積分。 虛線顯示每日平均值。
+   * **[!UICONTROL 每月總計]**&#x200B;顯示合約期間每個月使用的積分。 Select每月進行檢視。 如果您的合約期間開始於第一個月，則第一個月只能涵蓋當月的一部分。
 
-   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. 檢閱使用者表格，瞭解每位使用者本月已使用的信用數、其限制，以及已使用限制的百分比。 您可以搜尋、排序和篩選表格，並將其匯出為CSV檔案。 此表格顯示上次更新資料的時間。
+1. Select **[!UICONTROL 信用使用量]**&#x200B;標籤。
+1. 檢閱使用者表格。
 
-   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+   此表格顯示每位使用者本月已使用的信用數、其限制，以及已使用的限制百分比。 您可以搜尋、排序和篩選表格，並將其匯出為CSV檔案。 此表格顯示上次更新資料的時間。
+
+   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+若要移至限制設定，請在&#x200B;**[!UICONTROL 總覽]**&#x200B;標籤上選取&#x200B;**[!UICONTROL 管理限制]**。
+
+<!-- FLAG: Confirm where Manage limits leads. -->
 
 >[!NOTE]
 >
@@ -107,8 +129,12 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
    <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-1. Select一或多個使用者。 如果您的組織有許多使用者，請使用搜尋或篩選器來尋找他們。
-1. Select **[!UICONTROL 設定limit]**，然後選擇下列其中一個選項：
+1. Select一或多個使用者。
+
+   如果您的組織有許多使用者，請使用搜尋或篩選器來尋找他們。
+
+1. Select **[!UICONTROL 設定限制]**。
+1. 選擇下列其中一個選項。
 
    * **[!UICONTROL 建議的限制]：**&#x200B;同事會計算每個使用者的每月限制。 如需詳細資訊，請參閱[如何計算建議的限制](#suggested-limit)。
    * **[!UICONTROL 自訂限制]：**&#x200B;輸入選取的使用者每個月可以花費的積分數。 例如，輸入100，將每個月選取的50位使用者限製為100個銷退折讓。 輸入0可讓使用者開啟Co-worker，但封鎖他們提交提示。
@@ -119,7 +145,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 1. 檢閱選取範圍的摘要。
 1. 選取&#x200B;**[!UICONTROL 「套用」]**。
 
-   使用者清單會顯示每個選定使用者的每月限制。 新使用者會獲得其首次使用的預設限制（如果您設定）。
+   使用者清單現在會顯示每個選定使用者的每月限制。 新使用者會獲得其首次使用的預設限制（如果您設定）。
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
