@@ -11,9 +11,9 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c9ad9bbb1b10fcf6a407fa33823fd95c0bacfaf4
+source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
 workflow-type: tm+mt
-source-wordcount: '1321'
+source-wordcount: '1462'
 ht-degree: 0%
 ---
 <!--
@@ -73,7 +73,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
    ![顯示合約使用量、選定期間使用量和使用量圖表的「積分」頁面。](./assets/credits-overview.png)
 
-1. Select **[!UICONTROL 總覽]**&#x200B;索引標籤。
+1. 按一下&#x200B;**[!UICONTROL 概觀]**。
 1. 從第一個下拉式功能表Select句點型別，例如&#x200B;**[!UICONTROL 月]**。
 1. 使用箭頭或第二個下拉式選單，在Select中指定句號。
 
@@ -101,12 +101,20 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
    <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Select **[!UICONTROL 信用使用量]**&#x200B;標籤。
+1. 按一下&#x200B;**[!UICONTROL 信用使用量]**。
 1. 檢閱使用者表格。
 
-   此表格顯示每位使用者本月已使用的信用數、其限制，以及已使用的限制百分比。 您可以搜尋、排序和篩選表格，並將其匯出為CSV檔案。 此表格顯示上次更新資料的時間。
+   此頁面會顯示使用量重設的日期，以及上次更新限制的日期和時間。 此表格包含下列資料欄。
 
-   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
+   * **[!UICONTROL 使用者]**&#x200B;顯示每個使用者的名稱和電子郵件地址。 按一下欄標題來排序表格。
+   * **[!UICONTROL 本月積分]**&#x200B;顯示使用者本月使用的積分。
+   * **[!UICONTROL 每月限制]**&#x200B;顯示使用者的限制，如果使用者是劐免的，則為&#x200B;**[!UICONTROL 無限制]**。
+   * 限制&#x200B;]**的**[!UICONTROL %顯示使用者已使用限制的百分比，並帶有進度列。
+   * **[!UICONTROL 狀態]**&#x200B;顯示使用者是&#x200B;**[!UICONTROL 使用中]**、**[!UICONTROL 非使用中]**，還是已達到限制（**[!UICONTROL 已達到]**&#x200B;限制）。
+
+   表格上方的計數器顯示列出的使用者數，例如126個中的50個。 若要尋找使用者，請在&#x200B;**[!UICONTROL 搜尋]**&#x200B;中輸入名稱或電子郵件地址。
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
@@ -120,20 +128,25 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
 ## 設定每月信用額度 {#set-credit-limits}
 
-設定每月信用額度，以控制每位使用者可花費的信用額度。 您可以為單一使用者、選定使用者或列出的所有人設定限制。 限制在每個日曆月(UTC)的開始重設，不受合約期間影響。
+設定每月信用額度，以控制每位使用者可花費的信用額度。 您可以為單一使用者、選定使用者或所有使用者設定限制。 限制在每個日曆月(UTC)的開始重設，不受合約期間影響。 **[!UICONTROL 信用使用量]**&#x200B;索引標籤會顯示下次重設的日期。
 
-1. 開啟信用管理。 如需指示，請參閱[開啟信用管理](#open-credit-management)。
-1. 開啟使用者清單。
+1. [開啟信用管理](#open-credit-management)。
+1. 按一下&#x200B;**[!UICONTROL 信用使用量]**。
 
-   此清單包括有權存取Co-worker的使用者和技術（服務）帳戶。 被同事封鎖的使用者不符合資格，且不會收到評分。
+   ![信用使用量索引標籤，顯示具有每月限制的使用者表格和[設定所有使用者的限制]按鈕。](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   此表格列出可存取Co-worker的使用者和技術（服務）帳戶。 被同事封鎖的使用者不符合資格，且不會收到評分。
 
-1. Select一或多個使用者。
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-   如果您的組織有許多使用者，請使用搜尋或篩選器來尋找他們。
+1. Select使用者，用以設定的限制。
 
-1. Select **[!UICONTROL 設定限制]**。
+   * 若要選取一位使用者，請按一下該使用者列中的編輯圖示。
+   * 若要選取多位使用者，請選取每位使用者旁的核取方塊，然後按一下&#x200B;**[!UICONTROL 設定限制]**。 若要尋找使用者，請在&#x200B;**[!UICONTROL 搜尋]**&#x200B;中輸入名稱或電子郵件地址。
+   * 若要選取所有使用者，請按一下&#x200B;**[!UICONTROL 設定所有使用者的限制]**。
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
 1. 選擇下列其中一個選項。
 
    * **[!UICONTROL 建議的限制]：**&#x200B;同事會計算每個使用者的每月限制。 如需詳細資訊，請參閱[如何計算建議的限制](#suggested-limit)。
