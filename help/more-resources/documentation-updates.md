@@ -4,14 +4,20 @@ description: 請參閱CX Enterprise Coworker檔案中的最新和更新文章及
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c29ae8ac2b69dd3d5e52529875a9224cb697ebee
+source-git-commit: aedbc4586f5f8ce5856c1afc56e7579baac471ff
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '579'
 ht-degree: 1%
 ---
 # 文件更新 {#documentation-updates}
 
 使用此頁面尋找CX Enterprise Coworker檔案中的新內容及大幅更新內容。 更新會依月份列出，最新的排在前。 如需團隊同事的產品變更，請參閱[團隊同事發行說明](../coworker-for-teams/release-notes.md)。
+
+## 2026年12 {#dec-2026}
+
+**2026年12月8日**
+
+* 已更新： [同事聊天工作流程](../chat/use-cases/workflows.md)。 「協調的行銷活動」區段（現在稱為「Journey Optimizer協調的行銷活動」）會列出「協調的行銷活動」工作流程技能，取代「協調的行銷活動清單」、「協調的行銷活動取得」和「協調的行銷活動工作流程轉譯器」技能。
 
 ## 2026 年 11 月 {#nov-2026}
 
