@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -58,8 +58,8 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 ## 開啟信用管理 {#open-credit-management}
 
 1. 開啟同事體驗。 如需指示，請參閱[登入同事](/help/chat/ui-guide.md#sign-in)。
-1. 開啟設定檔功能表並選取&#x200B;**[!UICONTROL 管理員設定]**。
-1. Select **[!UICONTROL 積分]**。
+1. 開啟設定檔功能表並按一下&#x200B;**[!UICONTROL 管理員設定]**。
+1. 按一下&#x200B;**[!UICONTROL 積分]**。
 
    **[!UICONTROL 信用額度]**&#x200B;頁面開啟時有兩個標籤： **[!UICONTROL 總覽]**&#x200B;和&#x200B;**[!UICONTROL 信用使用量]**。
 
@@ -109,7 +109,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 使用者]**&#x200B;顯示每個使用者的名稱和電子郵件地址。 按一下欄標題來排序表格。
    * **[!UICONTROL 本月積分]**&#x200B;顯示使用者本月使用的積分。
    * **[!UICONTROL 每月限制]**&#x200B;顯示使用者的限制，如果使用者是劐免的，則為&#x200B;**[!UICONTROL 無限制]**。
-   * 限制&#x200B;**的**%顯示使用者已使用限制的百分比，並帶有進度列。
+   * 限制&#x200B;]**的**[!UICONTROL %顯示使用者已使用限制的百分比，並帶有進度列。
    * **[!UICONTROL 狀態]**&#x200B;顯示使用者是&#x200B;**[!UICONTROL 使用中]**、**[!UICONTROL 非使用中]**，還是已達到限制（**[!UICONTROL 已達到]**&#x200B;限制）。
 
    表格上方的計數器顯示列出的使用者數，例如126個中的50個。 若要尋找使用者，請在&#x200B;**[!UICONTROL 搜尋]**&#x200B;中輸入名稱或電子郵件地址。
@@ -118,7 +118,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-若要移至限制設定，請在&#x200B;**[!UICONTROL 總覽]**&#x200B;標籤上選取&#x200B;**[!UICONTROL 管理限制]**。
+若要移至限制設定，請在&#x200B;**[!UICONTROL 總覽]**&#x200B;標籤上按一下&#x200B;**[!UICONTROL 管理限制]**。
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -156,7 +156,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. 檢閱選取範圍的摘要。
-1. 選取&#x200B;**[!UICONTROL 「套用」]**。
+1. 按一下&#x200B;**[!UICONTROL 套用]**。
 
    使用者清單現在會顯示每個選定使用者的每月限制。 新使用者會獲得其首次使用的預設限制（如果您設定）。
 
