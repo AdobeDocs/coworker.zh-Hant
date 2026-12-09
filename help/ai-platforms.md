@@ -4,15 +4,24 @@ description: 瞭解適用於AI平台的Adobe CX Enterprise Coworker。 探索支
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 86f96b905c83d202ba5adbc0781582e96f61883e
+source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
 workflow-type: tm+mt
-source-wordcount: '2157'
+source-wordcount: '2212'
 ht-degree: 1%
 ---
 
 # 適用於AI平台的Adobe CX Enterprise Coworker
 
 使用適用於AI平台的Adobe CX Enterprise Coworker ，從您已經使用的AI工具中獲得行銷見解。 以自然語言提出問題，而不需切換工具。 尋找每個平台中列為Adobe CX Enterprise Coworker的產品。
+
+>[!IMPORTANT]
+>
+>[!DNL Real-Time CDP] MCP Beta將於2027年1月31日結束。 在此日期之後，您將無法再將MCP使用者端連線至Beta伺服器。
+>
+>若要繼續使用[!DNL Real-Time CDP]，請使用[!DNL Adobe CX Enterprise Coworker for AI Platforms]。
+>檢閱[!DNL Claude]、[!DNL ChatGPT]或[!DNL Microsoft Copilot]的[必要條件](#prerequisites)和[安裝指示](#set-up-coworker)。
+>
+>此通知僅適用於[!DNL Real-Time CDP] MCP Beta，不適用於[!DNL Adobe CX Enterprise Coworker]。
 
 在[設定同事](#set-up-coworker)中尋找可用的平台及其設定指示。
 
@@ -25,7 +34,7 @@ ht-degree: 1%
 在AI平台中使用同事之前，請確認您具備下列條件。
 
 * 為您的組織布建的Adobe CX Enterprise Coworker，以及您在Adobe中擁有該網站的存取權。
-* [Adobe CX Enterprise](https://business.adobe.com/tw/solutions/customer-experience-orchestration.html)應用程式之一。
+* [Adobe CX Enterprise](https://business.adobe.com/solutions/customer-experience-orchestration.html)應用程式之一。
 * 存取[設定同事](#set-up-coworker)中列出的AI平台。
 
 ## 資料存取與許可權 {#data-access-and-permissions}
@@ -50,7 +59,7 @@ AI平台中的同事反映與您的Adobe身分繫結的相同資料和存取層�
 
 ## 設定同事 {#set-up-coworker}
 
-選取可用的平台以取得設定指示。 安裝之後，請嘗試[範例提示](#example-prompts)。
+Select是可用的平台，提供設定指示。 安裝之後，請嘗試[範例提示](#example-prompts)。
 
 * [Microsoft Copilot](#microsoft-365-copilot)
 * [ChatGPT](#chatgpt)
@@ -138,11 +147,11 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
 
    ![標示自訂的克勞德導覽。](./assets/ai-platforms/claude/claude-customize.png)
 
-1. 選取&#x200B;**[!UICONTROL 聯結器]**，然後選取&#x200B;**[!UICONTROL 探索]**，並使用&#x200B;**[!UICONTROL 搜尋]**&#x200B;尋找Adobe CX Enterprise Coworker。
+1. Select **[!UICONTROL 聯結器]**，然後&#x200B;**[!UICONTROL 探索]**，並使用&#x200B;**[!UICONTROL 搜尋]**&#x200B;尋找Adobe CX Enterprise Coworker。
 
    ![Claude Custom頁面的Connectors索引標籤反白顯示，且Discover目錄開啟。](./assets/ai-platforms/claude/claude-connectors.png)
 
-1. 選取&#x200B;**[!UICONTROL Adobe CX Enterprise Coworker]**，然後選取&#x200B;**[!UICONTROL 連線到Claude]**。
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**，然後選取&#x200B;**[!UICONTROL 連線至Claude]**。
 
    ![Claude中的Adobe CX Enterprise Coworker聯結器詳細資料（已強調連線至Claude）。](./assets/ai-platforms/claude/claude-connect-coworker.png)
 
@@ -182,7 +191,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
 
 1. 在[!DNL Gemini Enterprise]中，移至&#x200B;**[!UICONTROL 代理程式]**&#x200B;目錄。
 1. 搜尋Adobe CX Enterprise Coworker。
-1. 選取&#x200B;**[!UICONTROL Adobe CX Enterprise Coworker]**&#x200B;並輸入提示以開始。
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**&#x200B;並輸入提示以開始使用。
 
 如需相關想法，請探索[主要使用案例](#key-use-cases)和[範例提示](#example-prompts)。
 
@@ -238,7 +247,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
 
    ![IBM watsonx Orchestrate連線設定，具有OAuth2授權代碼驗證及Co-worker伺服器位址。](./assets/ai-platforms/ibm/ibm-add-connection.png){width="700"}
 
-1. 選取&#x200B;**[!UICONTROL PKCE]**&#x200B;和&#x200B;**[!UICONTROL 成員認證]**，然後選取&#x200B;**[!UICONTROL 下一步]**。
+1. Select **[!UICONTROL PKCE]**&#x200B;和&#x200B;**[!UICONTROL 成員認證]**，然後選取&#x200B;**[!UICONTROL 下一步]**。
 1. 完成&#x200B;**[!UICONTROL 設定即時環境]**，然後選取&#x200B;**[!UICONTROL 完成]**&#x200B;以儲存連線。
 
 <!-- Confirm the customer process for obtaining OAuth settings before publication. -->
@@ -248,8 +257,8 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
 新增您的成員認證，以驗證與您的Adobe身分的連線。
 
 1. 移至&#x200B;**[!UICONTROL 設定]** > **[!UICONTROL 成員認證]**，然後選取&#x200B;**[!UICONTROL 新增成員認證]**。
-1. 選取您的Co-worker連線，然後繼續進行&#x200B;**[!UICONTROL 設定認證]**。
-1. 選取「**[!UICONTROL 連線並儲存]**」，然後在出現提示時使用您的Adobe認證登入。
+1. Select您的同事連線，並繼續&#x200B;**[!UICONTROL 設定認證]**。
+1. Select **[!UICONTROL 連線並儲存]**，然後在出現提示時使用您的Adobe憑證登入。
 1. 返回[!DNL IBM watsonx Orchestrate]並確認您的認證已成功新增。
 
 #### 登入MCP伺服器 {#ibm-register-server}
@@ -266,7 +275,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
    | [!UICONTROL MCP伺服器URL] | `https://mcp.coworker.experience.adobe.io` |
    | [!UICONTROL Connection] | 您已驗證的同事連線。 |
 
-1. 選取&#x200B;**[!UICONTROL 註冊]**，並等待伺服器註冊與工具匯入完成。
+1. Select **[!UICONTROL 註冊]**，並等待伺服器註冊與工具匯入完成。
 
    ![IBM watsonx Orchestrate使用可串流的HTTP傳輸與已驗證的連線來登入共同作業伺服器。](./assets/ai-platforms/ibm/ibm-register-mcp.png){width="700"}
 
@@ -276,8 +285,8 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
 
 1. 移至&#x200B;**[!UICONTROL 使用中詳細目錄]** > **[!UICONTROL 代理程式]**，然後開啟您要設定的代理程式。
 1. 在&#x200B;**[!UICONTROL 建置]**&#x200B;中，選取&#x200B;**[!UICONTROL 工具]**，然後選取&#x200B;**[!UICONTROL 新增工具]**。
-1. 選取&#x200B;**[!UICONTROL MCP伺服器]**，並從已註冊的Co-worker伺服器尋找工具。
-1. 選取您需要的同事工具，然後選取&#x200B;**[!UICONTROL 新增至代理程式]**。
+1. Select **[!UICONTROL MCP伺服器]**，並從您註冊的Co-worker伺服器尋找工具。
+1. Select您需要的同事工具，然後選取&#x200B;**[!UICONTROL 新增至代理程式]**。
 1. 在&#x200B;**[!UICONTROL 草稿預覽]**&#x200B;中輸入提示，並檢閱回應以確認連線是否有效。
 
 如需相關想法，請探索[主要使用案例](#key-use-cases)和[範例提示](#example-prompts)。
@@ -295,8 +304,8 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
 從[!DNL Databricks Marketplace]安裝Co-worker MCP服務。
 
 1. 在[!DNL Databricks]中，前往&#x200B;**[!UICONTROL 市集]**&#x200B;並搜尋Adobe同事。
-1. 選取&#x200B;**[!UICONTROL Adobe CX Enterprise Coworker]**，然後選取&#x200B;**[!UICONTROL 安裝]**。
-1. 選取&#x200B;**[!UICONTROL 目錄]**&#x200B;和&#x200B;**[!UICONTROL 結構描述]**，然後輸入&#x200B;**[!UICONTROL MCP服務名稱]**。
+1. Select **[!UICONTROL Adobe CX Enterprise Coworker]**，然後選取&#x200B;**[!UICONTROL 安裝]**。
+1. Select **[!UICONTROL 目錄]**&#x200B;和&#x200B;**[!UICONTROL 結構描述]**，然後輸入&#x200B;**[!UICONTROL MCP服務名稱]**。
 1. 保留清單所提供的連線設定，包括下列值。
 
    | 欄位 | 值 |
@@ -308,7 +317,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
    ![Adobe CX Enterprise Coworker的Databricks Marketplace安裝對話方塊，包含目錄、結構描述、連線和認證欄位。](./assets/ai-platforms/databricks/databricks-install.png){width="700"}
 
 1. 輸入您的&#x200B;**[!UICONTROL 使用者端識別碼]**&#x200B;和&#x200B;**[!UICONTROL 使用者端密碼]**。
-1. 檢閱並接受條款，然後選取[安裝]。**&#x200B;**
+1. 檢閱並接受條款，然後選取[安裝]。****
 
 <!-- Confirm the customer process for obtaining OAuth settings before publication. -->
 
