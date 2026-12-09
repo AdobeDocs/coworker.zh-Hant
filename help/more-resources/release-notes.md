@@ -25,7 +25,7 @@ ht-degree: 7%
 
 如需額外的發行涵蓋範圍，請選擇符合您使用體驗的附註。
 
-* [CX Enterprise Coworker發行說明](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker)： Experience Platform發行說明中列出的Co-worker Chat功能增強和修正。
+* [CX Enterprise Coworker發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/release-notes/latest#cx-enterprise-coworker)： Experience Platform發行說明中列出的Co-worker Chat功能增強和修正。
 * [[!UICONTROL 團隊的同事]發行說明](../coworker-for-teams/release-notes.md)：團隊的同事的功能增強和修正。 發行版本會持續傳遞。
 
 ## CX Enterprise 中央發行說明 {#cx-enterprise-release-notes}
