@@ -6,15 +6,16 @@ description: 瞭解CX Enterprise中的AI工具。 在CX Enterprise中使用AI來
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
+source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '420'
 ht-degree: 20%
 ---
 
 # CX Enterprise Coworker {#content}
 
 - [同事指南](home.md)
+- [全球整備](/help/global-readiness.md)
 - [適用於AI平台的Adobe CX Enterprise Coworker](/help/ai-platforms.md)
 - 管理 {#administration}
   - [同事的存取控制](./administration/access-control.md)
@@ -44,12 +45,12 @@ ht-degree: 20%
       - 歷程分析 {#journey-analysis}
         - [概覽](./chat/use-cases/data-insights/journey-analysis.md)
       - 對象和區段分析 {#audience-and-segment-analysis}
-        - [概覽](./chat/use-cases/data-insights/audience-and-segment-analysis.md)
+        - [概觀](./chat/use-cases/data-insights/audience-and-segment-analysis.md)
       - 業務績效 {#business-performance}
         - [概覽](./chat/use-cases/data-insights/business-performance.md)
         - [探索趨勢和根本原因](./chat/use-cases/data-insights/root-cause-analysis.md)
       - 內容績效 {#content-performance}
-        - [概覽](./chat/use-cases/data-insights/content-performance.md)
+        - [概觀](./chat/use-cases/data-insights/content-performance.md)
         - [提出關於內容的問題](./chat/use-cases/data-insights/ask-content-questions.md)
       - 行銷測量與歸因 {#marketing-measurement-and-attribution}
         - [概覽](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
@@ -120,7 +121,7 @@ ht-degree: 20%
   - 記憶 {#memory}
     - [什麼是記憶體？](./customizations/memory/what-is-memory.md)
 - 團隊同事 {#coworker-for-teams}
-  - [概覽](./coworker-for-teams/overview.md)
+  - [概觀](./coworker-for-teams/overview.md)
   - [建立電子郵件行銷活動](./coworker-for-teams/create-an-email-campaign.md)
   - [啟動及管理行銷活動](./coworker-for-teams/launch-manage-campaign.md)
   - [使用案例](./coworker-for-teams/use-cases.md)

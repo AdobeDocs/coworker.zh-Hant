@@ -1,21 +1,31 @@
 ---
 title: CX Enterprise Coworker發行說明
-description: 尋找Adobe CX Enterprise Coworker的發行說明，包括團隊的同事和Experience Cloud發行說明。
+description: 瞭解Adobe CX Enterprise Coworker中的發行版本和功能更新。 探索全球整備、支援的語言和相關產品的發行說明。
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ec3a8bf6dff44df068529cf1f7ceb699a027d65
+source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
 workflow-type: tm+mt
-source-wordcount: '137'
-ht-degree: 11%
+source-wordcount: '239'
+ht-degree: 7%
 ---
 # 發行說明 {#release-notes}
 
-尋找Adobe CX Enterprise Coworker的發行說明。 選擇符合您使用體驗的發行說明。
+瞭解Adobe CX Enterprise Coworker中的新功能和更新。 依日期檢閱每個版本。
+
+## 2026年12月7日 {#december-7-2026}
+
+使用支援語言的Co-worker，並翻譯目標市場的內容。
+
+| 功能 | 說明 |
+| --- | --- |
+| 全球整備 | 使用當地語系化的產品體驗，與支援語言的同事聊天交談，並翻譯文字和RTF文字。 介面和交談語言包括英文、西班牙文、法文、德文、義大利文、巴西葡萄牙文、簡體中文、繁體中文、日文和韓文。 內容本地化技能支援21種語言，列在[支援的翻譯語言](/help/global-readiness.md#supported-translation-languages)下。 同事在翻譯之前會先檢查支援的翻譯配對。 如需存取詳細資訊，請檢閱[語言可用性](/help/global-readiness.md#language-availability)。 深入瞭解[全域整備](/help/global-readiness.md)。 |
 
 ## 同事發行說明 {#coworker-release-notes}
 
-* [CX Enterprise Coworker發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/release-notes/latest#cx-enterprise-coworker)： Experience Platform發行說明中列出的Co-worker Chat功能增強和修正。
+如需額外的發行涵蓋範圍，請選擇符合您使用體驗的附註。
+
+* [CX Enterprise Coworker發行說明](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker)： Experience Platform發行說明中列出的Co-worker Chat功能增強和修正。
 * [[!UICONTROL 團隊的同事]發行說明](../coworker-for-teams/release-notes.md)：團隊的同事的功能增強和修正。 發行版本會持續傳遞。
 
 ## CX Enterprise 中央發行說明 {#cx-enterprise-release-notes}
