@@ -4,9 +4,9 @@ description: 請參閱CX Enterprise Coworker檔案中的最新和更新文章及
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: dfe180fcee00a2c8deede0ea2fcc4401f0e339be
 workflow-type: tm+mt
-source-wordcount: '608'
+source-wordcount: '638'
 ht-degree: 0%
 ---
 # 文件更新 {#documentation-updates}
@@ -18,6 +18,7 @@ ht-degree: 0%
 **2026年12月10日**
 
 * 新增： [在同事中管理積分](../administration/manage-credits.md)。 管理員可以檢視組織和使用者信用使用情況、設定每月信用限制，並瞭解達到限制時的警報和強制執行。
+* 已更新： [同事聊天工作流程](../chat/use-cases/workflows.md)。 「Journey Optimizer協調的行銷活動」區段（現在稱為Journey Optimizer行銷活動）也會列出「行銷活動管理」技能，以建立和管理動作和API觸發的行銷活動。
 
 **2026年12月8日**
 
