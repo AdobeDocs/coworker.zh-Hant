@@ -150,7 +150,7 @@ Select影像或文字本文，然後按一下AI圖示以產生或重新產生內
 
 ![](./assets/create-an-email-campaign-9.png)
 
-**具有授權的使用者**：您擁有Adobe Express網頁編輯器的完整存取權，可讓您調整資產設定、使用Firefly產生內容、新增文字以及套用其他自訂。 如需完整詳細資訊，請參閱[Adobe Express檔案](https://helpx.adobe.com/express/web.html)。
+**具有授權的使用者**：您擁有Adobe Express網頁編輯器的完整存取權，可讓您調整資產設定、使用Firefly產生內容、新增文字以及套用其他自訂。 如需完整詳細資訊，請參閱[Adobe Express檔案](https://helpx.adobe.com/tw/express/web.html)。
 
 **沒有授權的使用者**：您可以使用下列任何工具：
 
