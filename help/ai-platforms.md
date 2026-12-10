@@ -4,24 +4,15 @@ description: 瞭解適用於AI平台的Adobe CX Enterprise Coworker。 探索支
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
+source-git-commit: 30c33aa813480695bb70644348526027fa2ec185
 workflow-type: tm+mt
-source-wordcount: '2212'
+source-wordcount: '2157'
 ht-degree: 1%
 ---
 
 # 適用於AI平台的Adobe CX Enterprise Coworker
 
 使用適用於AI平台的Adobe CX Enterprise Coworker ，從您已經使用的AI工具中獲得行銷見解。 以自然語言提出問題，而不需切換工具。 尋找每個平台中列為Adobe CX Enterprise Coworker的產品。
-
->[!IMPORTANT]
->
->[!DNL Real-Time CDP] MCP Beta將於2027年1月31日結束。 在此日期之後，您將無法再將MCP使用者端連線至Beta伺服器。
->
->若要繼續使用[!DNL Real-Time CDP]，請使用[!DNL Adobe CX Enterprise Coworker for AI Platforms]。
->檢閱[!DNL Claude]、[!DNL ChatGPT]或[!DNL Microsoft Copilot]的[必要條件](#prerequisites)和[安裝指示](#set-up-coworker)。
->
->此通知僅適用於[!DNL Real-Time CDP] MCP Beta，不適用於[!DNL Adobe CX Enterprise Coworker]。
 
 在[設定同事](#set-up-coworker)中尋找可用的平台及其設定指示。
 
@@ -34,7 +25,7 @@ ht-degree: 1%
 在AI平台中使用同事之前，請確認您具備下列條件。
 
 * 為您的組織布建的Adobe CX Enterprise Coworker，以及您在Adobe中擁有該網站的存取權。
-* [Adobe CX Enterprise](https://business.adobe.com/tw/solutions/customer-experience-orchestration.html)應用程式之一。
+* [Adobe CX Enterprise](https://business.adobe.com/solutions/customer-experience-orchestration.html)應用程式之一。
 * 存取[設定同事](#set-up-coworker)中列出的AI平台。
 
 ## 資料存取與許可權 {#data-access-and-permissions}
@@ -317,7 +308,7 @@ ChatGPT中的![Adobe CX Enterprise Coworker詳細資料，其中的[安裝外掛
    ![Adobe CX Enterprise Coworker的Databricks Marketplace安裝對話方塊，包含目錄、結構描述、連線和認證欄位。](./assets/ai-platforms/databricks/databricks-install.png){width="700"}
 
 1. 輸入您的&#x200B;**[!UICONTROL 使用者端識別碼]**&#x200B;和&#x200B;**[!UICONTROL 使用者端密碼]**。
-1. 檢閱並接受條款，然後選取[安裝]。**&#x200B;**
+1. 檢閱並接受條款，然後選取[安裝]。****
 
 <!-- Confirm the customer process for obtaining OAuth settings before publication. -->
 
