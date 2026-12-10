@@ -6,7 +6,7 @@ description: 瞭解CX Enterprise中的AI工具。 在CX Enterprise中使用AI來
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
 source-wordcount: '420'
 ht-degree: 20%
@@ -20,7 +20,7 @@ ht-degree: 20%
 - 管理 {#administration}
   - [同事的存取控制](./administration/access-control.md)
   - [稽核同事事件](./administration/audit.md)
-  - {hide-from-toc}[管理同事積分](./administration/manage-credits.md)
+  - [管理同事業績](./administration/manage-credits.md)
 - 同事聊天 {#chat}
   - [關於同事聊天](./chat/overview.md)
   - [開始使用同事聊天](./chat/ui-guide.md)
@@ -31,7 +31,7 @@ ht-degree: 20%
       - [關於分析資料](./chat/use-cases/data-insights/analytics-overview.md)
       - [開始分析資料](./chat/use-cases/data-insights/analytics-chat.md)
       - 智慧型實作與管理 {#intelligent-implementation-and-administration}
-        - [概覽](./chat/use-cases/data-insights/data-governance-and-validation.md)
+        - [概觀](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [規劃您的實作](./chat/use-cases/data-insights/implementation-guide.md)
         - [產生實施檢查清單](./chat/use-cases/data-insights/intelligent-checklist.md)
         - [升級時驗證AA至CJA資料](./chat/use-cases/data-insights/data-validation-aa-cja.md)
@@ -47,10 +47,10 @@ ht-degree: 20%
       - 對象和區段分析 {#audience-and-segment-analysis}
         - [概觀](./chat/use-cases/data-insights/audience-and-segment-analysis.md)
       - 業務績效 {#business-performance}
-        - [概覽](./chat/use-cases/data-insights/business-performance.md)
+        - [概觀](./chat/use-cases/data-insights/business-performance.md)
         - [探索趨勢和根本原因](./chat/use-cases/data-insights/root-cause-analysis.md)
       - 內容績效 {#content-performance}
-        - [概觀](./chat/use-cases/data-insights/content-performance.md)
+        - [概覽](./chat/use-cases/data-insights/content-performance.md)
         - [提出關於內容的問題](./chat/use-cases/data-insights/ask-content-questions.md)
       - 行銷測量與歸因 {#marketing-measurement-and-attribution}
         - [概覽](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
