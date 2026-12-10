@@ -4,14 +4,22 @@ description: 瞭解Adobe CX Enterprise Coworker中的發行版本和功能更新
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '281'
 ht-degree: 7%
 ---
 # 發行說明 {#release-notes}
 
 瞭解Adobe CX Enterprise Coworker中的新功能和更新。 依日期檢閱每個版本。
+
+## 2026年12月10日 {#december-10-2026}
+
+管理同事信用並控制整個組織的使用情況。
+
+| 功能 | 說明 |
+| --- | --- |
+| 管理積分 | 管理員可以檢視已訂約、可用及已消費的信用額度、監控組織與個別使用者的使用情況，以及設定每月信用額度。 深入瞭解[管理積分](/help/administration/manage-credits.md)。 |
 
 ## 2026年12月7日 {#december-7-2026}
 
@@ -25,7 +33,7 @@ ht-degree: 7%
 
 如需額外的發行涵蓋範圍，請選擇符合您使用體驗的附註。
 
-* [CX Enterprise Coworker發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/release-notes/latest#cx-enterprise-coworker)： Experience Platform發行說明中列出的Co-worker Chat功能增強和修正。
+* [CX Enterprise Coworker發行說明](https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/latest#cx-enterprise-coworker)： Experience Platform發行說明中列出的Co-worker Chat功能增強和修正。
 * [[!UICONTROL 團隊的同事]發行說明](../coworker-for-teams/release-notes.md)：團隊的同事的功能增強和修正。 發行版本會持續傳遞。
 
 ## CX Enterprise 中央發行說明 {#cx-enterprise-release-notes}

@@ -4,14 +4,16 @@ description: 瞭解如何檢視信用使用情況、設定使用者的每月信�
 last-substantial-update: '2026-12-02T00:00:00.000Z'
 level: Beginner
 role: Admin
-hide: true
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
+feature_v2:
+  - id: 581cd6ce-99bf-5c0a-91a6-4c785bc9bf93
+    internal-label: Admin settings
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -109,7 +111,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 使用者]**&#x200B;顯示每個使用者的名稱和電子郵件地址。 按一下欄標題來排序表格。
    * **[!UICONTROL 本月積分]**&#x200B;顯示使用者本月使用的積分。
    * **[!UICONTROL 每月限制]**&#x200B;顯示使用者的限制，如果使用者是劐免的，則為&#x200B;**[!UICONTROL 無限制]**。
-   * 限制&#x200B;**的**%顯示使用者已使用限制的百分比，並帶有進度列。
+   * 限制&#x200B;]**的**[!UICONTROL %顯示使用者已使用限制的百分比，並帶有進度列。
    * **[!UICONTROL 狀態]**&#x200B;顯示使用者是&#x200B;**[!UICONTROL 使用中]**、**[!UICONTROL 非使用中]**，還是已達到限制（**[!UICONTROL 已達到]**&#x200B;限制）。
 
    表格上方的計數器顯示列出的使用者數，例如126個中的50個。 若要尋找使用者，請在&#x200B;**[!UICONTROL 搜尋]**&#x200B;中輸入名稱或電子郵件地址。
