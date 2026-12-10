@@ -4,14 +4,16 @@ description: 瞭解Adobe CX Enterprise Coworker中的發行版本和功能更新
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: ce66c70a1f2db9c46da90d9fb27b0e196660d229
+source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '223'
 ht-degree: 8%
 ---
 # 發行說明 {#release-notes}
 
 瞭解Adobe CX Enterprise Coworker中的新功能和更新。 依日期檢閱每個版本。
+
+**相關：** [[!UICONTROL 團隊的協力電腦]發行說明](../coworker-for-teams/release-notes.md)。
 
 ## 2026年12月10日 {#december-10-2026}
 
@@ -28,10 +30,6 @@ ht-degree: 8%
 | 功能 | 說明 |
 | --- | --- |
 | 全球整備 | 使用當地語系化的產品體驗，與支援語言的同事聊天交談，並翻譯文字和RTF文字。 介面和交談語言包括英文、西班牙文、法文、德文、義大利文、巴西葡萄牙文、簡體中文、繁體中文、日文和韓文。 內容本地化技能支援21種語言，列在[支援的翻譯語言](/help/global-readiness.md#supported-translation-languages)下。 同事在翻譯之前會先檢查支援的翻譯配對。 如需存取詳細資訊，請檢閱[語言可用性](/help/global-readiness.md#language-availability)。 深入瞭解[全域整備](/help/global-readiness.md)。 |
-
-## 適用於團隊的同事發行說明 {#coworker-release-notes}
-
-* 如需功能增強和修正，請參閱[[!UICONTROL 團隊合作者]發行說明](../coworker-for-teams/release-notes.md)。 發行版本會持續傳遞。
 
 ## CX Enterprise 中央發行說明 {#cx-enterprise-release-notes}
 

@@ -4,24 +4,15 @@ description: 瞭解適用於AI平台的Adobe CX Enterprise Coworker。 探索支
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 01937ab683ed4f3d5362842a8dce713832b83494
+source-git-commit: 30c33aa813480695bb70644348526027fa2ec185
 workflow-type: tm+mt
-source-wordcount: '2212'
+source-wordcount: '2157'
 ht-degree: 1%
 ---
 
 # 適用於AI平台的Adobe CX Enterprise Coworker
 
 使用適用於AI平台的Adobe CX Enterprise Coworker ，從您已經使用的AI工具中獲得行銷見解。 以自然語言提出問題，而不需切換工具。 尋找每個平台中列為Adobe CX Enterprise Coworker的產品。
-
->[!IMPORTANT]
->
->[!DNL Real-Time CDP] MCP Beta將於2027年1月31日結束。 在此日期之後，您將無法再將MCP使用者端連線至Beta伺服器。
->
->若要繼續使用[!DNL Real-Time CDP]，請使用[!DNL Adobe CX Enterprise Coworker for AI Platforms]。
->檢閱[!DNL Claude]、[!DNL ChatGPT]或[!DNL Microsoft Copilot]的[必要條件](#prerequisites)和[安裝指示](#set-up-coworker)。
->
->此通知僅適用於[!DNL Real-Time CDP] MCP Beta，不適用於[!DNL Adobe CX Enterprise Coworker]。
 
 在[設定同事](#set-up-coworker)中尋找可用的平台及其設定指示。
 
