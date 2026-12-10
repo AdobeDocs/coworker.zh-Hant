@@ -4,9 +4,9 @@ title: 建立電子郵件行銷活動
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c016088569c32dce8357ce56f6783cd7ef84b145
+source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
 workflow-type: tm+mt
-source-wordcount: '933'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # 建立電子郵件行銷活動 {#create-an-email-campaign}
@@ -110,13 +110,44 @@ _使用時機：您可能知道您想要什麼，但想要一點協助（或使�
   * 「縮短正文復本。」
   * 「讓call to action更強大。」
 
-您也可以使用AI按鈕來協助調整您的「主旨」或「預覽文字」。
+按一下「**寄件者設定**」以使用AI按鈕來協助調整電子郵件的主旨或預覽標題。
 
-![](./assets/create-an-email-campaign-4.png)
+![](./assets/create-an-email-campaign-4.png){width="600" zoomable="yes"}
 
 >[!TIP]
 >
->在「行銷活動同事」編輯器或對話方塊（行銷活動、歷程等）中，隨時按ESC鍵 以快速結束。
+>無論您何時在團隊編輯器或對話方塊（行銷活動、歷程等）的同事中，都按下ESC鍵 以快速結束。
+
+### 編輯器中的動作
+
+**案頭和行動檢視**
+
+Select行動或案頭圖示，以瞭解電子郵件將以何種格式呈現，並視需要進行變更。
+
+**版本記錄**
+
+按一下「版本記錄」圖示以檢閱電子郵件所有先前的版本，並視需要恢復為版本。
+
+**產生影像和文字**
+
+Select影像或文字本文，然後按一下AI圖示以產生或重新產生內容。
+
+影像：輸入提示，讓您建立或編輯影像。
+
+文字：將文字縮短或加長、更新其色調，或完全重寫。 您也可以輸入自訂指示。
+
+**在Adobe Express中編輯影像**
+
+使用Adobe Express在團隊的同事中編輯影像。 無論是否擁有授權，您皆可加以使用。
+
+擁有授權的使用者：您擁有Adobe Express網頁編輯器的完整存取權，可讓您調整資產設定、使用Firefly產生內容、新增文字及套用其他自訂。 如需完整詳細資訊，請參閱[Adobe Express檔案](https://helpx.adobe.com/express/web.html)。
+
+沒有授權的使用者：您可以使用下列任何工具：
+
+* 調整影像大小
+* 移除背景
+* 裁切影像
+* 轉換為JPEG或PNG
 
 ## 步驟5：傳送測試電子郵件
 
@@ -161,3 +192,7 @@ _使用時機：您可能知道您想要什麼，但想要一點協助（或使�
 **如何與隊友共用行銷活動草稿以供檢閱？**
 
 目前沒有「共用」按鈕。 不過，您可以將內容下載為HTML，或將其匯出為PDF或Word檔案。
+
+**Adobe是否保留影像上的認證？**
+
+是，匯出或下載會保留您的內容認證，而一般使用者收件匣中的任何電子郵件登陸（藉由傳送測試電子郵件或啟動促銷活動）則會保留內容認證。 [了解更多](/help/coworker-for-teams/c2pa-metadata.md)
