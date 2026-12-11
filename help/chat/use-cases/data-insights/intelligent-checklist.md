@@ -1,9 +1,29 @@
 ---
 title: 在同事專案中產生實作檢查清單
 description: 瞭解Co-worker Projects如何從您的「實作指南」計畫產生預先填入的實作檢查清單，以及您可以指派和追蹤的步驟。
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -32,6 +52,9 @@ Adobe CX Enterprise Coworker可在同事專案中產生實作檢查清單專案�
 
 * 對於團隊前進之前需要簽核的步驟，引入核准門檻。
 
+## 規劃Customer Journey Analytics實施：逐步計畫
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## 開始之前
 
@@ -59,9 +82,9 @@ Adobe CX Enterprise Coworker可在同事專案中產生實作檢查清單專案�
 
 1. 登入同事。
 
-1. 在導覽邊欄中選取&#x200B;[!UICONTROL **專案**]。
+1. 導覽邊欄中的Select [!UICONTROL **專案**]。
 
-1. 選取「[!UICONTROL **新專案**]」，然後選取符合您實作指南計畫的預先定義行動手冊。
+1. Select [!UICONTROL **新專案**]，然後選取符合您實作指南計畫的預先定義Playbook。
 
    同事會將您的計畫轉換為專案，預先填入您路徑的有序步驟。
 

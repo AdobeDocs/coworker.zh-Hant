@@ -1,9 +1,37 @@
 ---
 title: 與同事驗證您的串流媒體實作
 description: 瞭解同事的串流媒體驗證技能如何檢查您的設定、工作階段和記錄，以確認您的實施是否正確追蹤。
-source-git-commit: b54085a497ca4bbf0003d5837d816206a4d40396
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23121
+TQID: 'https://experienceleague.adobe.com/SgVOzZ1T6dKZh4NKLsYe-oA47NLZnwTXllNWbOx1f6A'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 31a10710-3859-52ec-a69b-235956be51c2
+    internal-label: Chat
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
+    internal-label: Metadata
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: c1579802-ddd4-4214-8a91-97b2066abe11
+    internal-label: Troubleshooting
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '1304'
+source-wordcount: '1312'
 ht-degree: 0%
 ---
 
@@ -33,6 +61,10 @@ Adobe CX Enterprise Coworker包含串流媒體驗證技能，可檢查您在Edge
   此功能目前處於「有限可用性」。
 
 * 透過單一提示取得整體健康狀態檢查，不需要工作階段ID或記錄，並彙總您的設定和最近工作階段的範例。
+
+## 規劃、實作及驗證串流媒體實作
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
 
 ## 開始之前
 
@@ -65,7 +97,7 @@ Adobe CX Enterprise Coworker包含串流媒體驗證技能，可檢查您在Edge
 
 1. 登入同事。
 
-1. 選取&#x200B;**[!UICONTROL 新增聊天]**。
+1. Select **[!UICONTROL 新聊天]**。
 
 1. 在文字欄位中，說明您要驗證的內容。 例如：
 
