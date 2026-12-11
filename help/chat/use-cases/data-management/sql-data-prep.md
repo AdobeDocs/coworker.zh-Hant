@@ -10,7 +10,7 @@ ht-degree: 1%
 ---
 # 使用SQL準備和管理資料
 
-使用Adobe CX Enterprise Coworker中的自然語言提示，使用SQL準備和管理您的Adobe Experience Platform資料。 使用SQL資料準備來產生、預覽、最佳化、疑難排解以及排程對話中的[資料Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview)查詢。
+使用Adobe CX Enterprise Coworker中的自然語言提示，使用SQL準備和管理您的Adobe Experience Platform資料。 使用SQL資料準備來產生、預覽、最佳化、疑難排解以及排程對話中的[資料Distiller](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/data-distiller/overview)查詢。
 
 >[!AVAILABILITY]
 >
@@ -31,7 +31,7 @@ ht-degree: 1%
 
 Co-worker產生或更新SQL之後，您可以繼續交談以預覽結果、調整查詢、儲存查詢，或排程重複執行。
 
-如需使用同事介面的指引，請參閱[同事使用者介面指南](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide)。
+如需使用同事介面的指引，請參閱[同事使用者介面指南](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide)。
 
 ## 支援的功能 {#supported-capabilities}
 
@@ -58,7 +58,7 @@ Co-worker產生或更新SQL之後，您可以繼續交談以預覽結果、調�
 
 當需要其他資訊時，同事可以詢問後續問題，例如識別適當的資料集或確認排程的時區。
 
-查詢預覽最多可傳回5列。 若要直接在Experience Platform中執行和使用查詢，請參閱[查詢編輯器UI指南](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)。
+查詢預覽最多可傳回5列。 若要直接在Experience Platform中執行和使用查詢，請參閱[查詢編輯器UI指南](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/ui/user-guide)。
 
 <!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
 
@@ -116,7 +116,7 @@ Co-worker會傳回產生的SQL，並可執行查詢以預覽結果。
 
 已最佳化透過SQL編寫功能產生的SQL。 您不需要個別提交新產生的SQL以進行最佳化。
 
-如需SQL語法和支援的命令，請參閱[查詢服務SQL參考](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)。
+如需SQL語法和支援的命令，請參閱[查詢服務SQL參考](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/sql/overview)。
 
 ### 診斷並修正SQL錯誤 {#diagnose-sql-errors}
 
@@ -159,7 +159,7 @@ Co-worker更正查詢後，請要求它執行查詢並預覽結果。
 
 ![確認已排程SQL查詢的同事回應，包括儲存的範本、排程、時區、結束日期、排程狀態以及失敗警示。](../../assets/sql-data-prep/schedule-query.png)
 
-如需有關查詢排程、週期設定、輸出資料集和警示的詳細資訊，請參閱[查詢排程](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)。
+如需有關查詢排程、週期設定、輸出資料集和警示的詳細資訊，請參閱[查詢排程](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/ui/query-schedules)。
 
 ## 後續步驟 {#next-steps}
 
@@ -170,7 +170,7 @@ Co-worker更正查詢後，請要求它執行查詢並預覽結果。
 
 如需底層「資料Distiller」和「查詢服務」功能的相關資訊，請參閱下列指南：
 
-- [資料Distiller概觀](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview)
-- [查詢編輯器UI指南](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
-- [查詢排程](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)
-- [查詢服務SQL參考](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)
+- [資料Distiller概觀](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/data-distiller/overview)
+- [查詢編輯器UI指南](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/ui/user-guide)
+- [查詢排程](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/ui/query-schedules)
+- [查詢服務SQL參考](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/sql/overview)
