@@ -4,9 +4,9 @@ title: 同事聊天工作流程
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
+source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
 workflow-type: tm+mt
-source-wordcount: '9476'
+source-wordcount: '9619'
 ht-degree: 6%
 ---
 # 同事聊天工作流程 {#use-cases}
@@ -36,9 +36,9 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 
 **相關資訊**
 
-* [AEM中的代理程式功能：品牌體驗 — 體驗生產 — 網站](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
+* [AEM中的代理程式功能：品牌體驗 — 體驗生產 — 網站](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
 
-* [AEM的代理程式功能：品牌體驗 — 體驗生產 — Forms](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
+* [AEM的代理程式功能：品牌體驗 — 體驗生產 — Forms](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
 
 ### 開發
 
@@ -53,7 +53,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 
 **相關資訊**
 
-* [AEM的代理程式功能：品牌體驗 — 開發](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
+* [AEM的代理程式功能：品牌體驗 — 開發](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
 
 ### 入門
 
@@ -66,7 +66,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 
 **相關資訊**
 
-* [AEM的代理功能：品牌體驗 — 入門](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
+* [AEM的代理功能：品牌體驗 — 入門](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
 
 ## 內容顧問
 
@@ -81,7 +81,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 
 **相關資訊**
 
-* [AEM的代理程式功能：內容顧問 — 內容探索](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
+* [AEM的代理程式功能：內容顧問 — 內容探索](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
 
 ### 內容最佳化
 
@@ -93,7 +93,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 
 **相關資訊**
 
-* [AEM中的代理程式功能：內容警告器 — 內容最佳化](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
+* [AEM中的代理程式功能：內容警告器 — 內容最佳化](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
 
 ## 品牌控管
 
@@ -106,7 +106,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 
 **相關資訊**
 
-* [AEM的代理程式功能：品牌控管](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
+* [AEM的代理程式功能：品牌控管](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
 
 ## 資料深入分析
 
@@ -131,6 +131,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 | 工作流程 | 說明 | 技能 | 應用程式 | 範例提示 |
 | --- | --- | --- | --- | --- |
 | [從自然語言建立對象](audiences/create-audience-from-natural-language.md) | 透過每個階段的使用者核准，策劃逐步的受眾建立。 這包括B2C和B2B對象。 | `audience-creation-flow` | Real-Time CDP | 「建立過去30天內購買的使用者受眾」<br>「為加州的高價值忠誠會員建立區段」 |
+| 使用SQL （可用性限制）建立對象 | 使用SQL跨資料湖資料集定義對象成員資格、估計對象規模、透過使用者核准建立對象，以及排程週期性成員資格重新整理 | <!-- TODO: Confirm skill name --> | Adobe Experience Platform、Real-Time CDP | 「建立平均訂購值在其地區前10%的客戶對象」 <br> 「建立過去90天購買但未在過去30天內購買的客戶對象」 <br> 「每個星期一重新整理此對象」 |
 | 建置PQL定義 | 從XDM屬性、行為事件或現有對象中組合對象定義；支援彙總和時間範圍 | `segment-definition-assembly` | Real-Time CDP | 「為檢視3個以上產品但未購買的使用者建立PQL」 <br>「為我的事件條件新增7天時段」 |
 | 搜尋和尋找對象 | 依ID、名稱、語意搜尋尋找對象；偵測重複專案並分析重疊；根據區段定義尋找對象 | `audience-search` | Real-Time CDP | 「尋找所有忠誠受眾」<br>「我的『節日購物者』受眾是否有重複專案？」 |
 | 預估對象規模 | 使用Adobe Experience Platform預覽API搭配輪詢來預估PQL運算式的設定檔觸及率 | `audience-size-estimate` | Real-Time CDP | 「此對象有多大？」 <br> 「此PQL運算式的預估觸及率」 |
@@ -220,7 +221,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 
 >[!AVAILABILITY]
 >
->處理程式管理員位於&#x200B;**beta**。 若要深入瞭解程式管理員，請閱讀[程式管理員概觀](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/process-manager/home)。
+>處理程式管理員位於&#x200B;**beta**。 若要深入瞭解程式管理員，請閱讀[程式管理員概觀](https://experienceleague.adobe.com/en/docs/experience-platform/process-manager/home)。
 
 | 工作流程 | 說明 | 技能 | 應用程式 | 範例提示 |
 | --- | --- | --- | --- | --- |
@@ -306,9 +307,9 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 
 **相關資訊**
 
-* [開始使用Adobe Campaign](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/get-started){target="_blank"}提供Adobe Campaign v8的概述。
-* [使用AI](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/new/ai-features){target="_blank"}提供Adobe Campaign v8中同事和可用技能的概觀。
-* [在Campaign Web中使用AI](https://experienceleague.adobe.com/zh-hant/docs/campaign-web/v8/start/ai-features){target="_blank"}說明如何從Campaign Web開啟Co-worker，並列出建議的提示。
+* [開始使用Adobe Campaign](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/get-started){target="_blank"}提供Adobe Campaign v8的概述。
+* [使用AI](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"}提供Adobe Campaign v8中同事和可用技能的概觀。
+* [在Campaign Web中使用AI](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"}說明如何從Campaign Web開啟Co-worker，並列出建議的提示。
 
 ## 最佳化
 
@@ -358,7 +359,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 | 實體解析度和連結 | 使用語意和辭彙搜尋來解析對實際Experience Platform實體的實體提及，並探索XDM欄位 | `entity-linking` | Adobe Experience Platform | 「將『節日購物者』解析為實際受眾」<br>「尋找與購買記錄相關的我欄位」 |
 | 管理自訂技能 | 儲存、修改或刪除使用者擁有的可重複使用技能，這些技能會跨工作階段存留 | `manage-skill` | 所有符合資格的應用程式 | 「將工作流程另存為技能」 <br>「刪除我的每週報告技能」 <br>「將此變成可重複使用的技能」 |
 | 監控串流容量和違規情形 | 檢查沙箱間目前和歷史串流使用情況、容量和違規狀態 | `observability-streaming-capacity`, `observability-streaming-usage`, `observability-capacity-breaches` | Adobe Experience Platform | 「我目前的沙箱中目前的串流容量是多少？」 <br> 「我目前的沙箱在上星期是否超過容量限制？」 |
-| [檢視健康情況檢查評估結果](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/run-and-operate/health-checks/overview) | 檢視沙箱的最新健康情況檢查評估、深入研究失敗檢查，並檢視受影響的實體 | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | 「我的沙箱有什麼問題？」 <br> 「告訴我關於我最新的健康情況檢查評估」 <br> 「自訂名稱空間描述檢查有哪些問題？」 |
+| [檢視健康情況檢查評估結果](https://experienceleague.adobe.com/en/docs/experience-platform/run-and-operate/health-checks/overview) | 檢視沙箱的最新健康情況檢查評估、深入研究失敗檢查，並檢視受影響的實體 | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | 「我的沙箱有什麼問題？」 <br> 「告訴我關於我最新的健康情況檢查評估」 <br> 「自訂名稱空間描述檢查有哪些問題？」 |
 | 修正健康情況檢查問題 | 在進行任何變更之前，只要您核准，即可直接從聊天中修正標幟的身分名稱空間、合併原則和結構描述問題 | `rao-remediate-identity-namespace-description`, `rao-remediate-merge-policy-duplicate-name`, `rao-remediate-missing-audit-field-group`, `rao-remediate-default-merge-policy-naming` | Adobe Experience Platform | 「修正身分名稱空間說明」 <br> 「修正重複的合併原則名稱」 <br> 「修正缺少稽核欄位群組的結構描述」 <br> 「修正預設的合併原則命名」 |
 
 ## 資料管理
@@ -367,6 +368,7 @@ Co-worker Chat可讓您使用自然語言來查詢、分析和處理您的[!DNL 
 | --- | --- | --- | --- | --- |
 | [尋找值得最佳化或清理的資料](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | 瞭解您是否可透過將最大、最少使用或忘記的資料集顯示為候選資料集來進行清理或資料湖保留原則，以最佳化您的Experience Event資料 | `List datasets` | Adobe Experience Platform | 「我感覺我的資料可以最佳化」 <br> 「協助我瞭解我的資料的價值」 <br> 「最佳化我的沙箱資料」 <br> 「清理我的沙箱資料集」 |
 | [調查資料集的使用情況並管理其保留](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | 一旦您找到值得進一步檢視的資料集，即可瞭解資料集的使用積極性、模型化潛在資料湖保留原則的影響，並在您準備就緒時設定、變更或移除該原則，並在任何變更前完成稽核和核准 | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | 「使用我的Web事件資料集的積極性如何？」 <br> 「如果對此資料集設定60天的保留期，會有什麼影響？」 |
+| [使用SQL準備和管理資料](./data-management/sql-data-prep.md) | 從自然語言產生SQL、預覽查詢結果、最佳化現有查詢、診斷並修正SQL錯誤，以及排程含有警示的週期性查詢 | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | 「撰寫SQL查詢以依據事件型別摘要客戶參與」 <br>「最佳化此查詢而不變更其結果」 <br>「診斷並修正此SQL錯誤」 <br>「排程此查詢以每日執行，並在查詢失敗時提醒我」 |
 
 ## 沙箱工具
 
