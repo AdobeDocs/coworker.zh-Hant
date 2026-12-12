@@ -54,7 +54,7 @@ Adobe CX Enterprise Coworker可在同事專案中產生實作檢查清單專案�
 
 ## 規劃Customer Journey Analytics實施：逐步計畫
 
->[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510429/?captions=chi_hant&learn=on&enablevpops)
 
 ## 開始之前
 

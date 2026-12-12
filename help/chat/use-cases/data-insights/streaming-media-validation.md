@@ -64,7 +64,7 @@ Adobe CX Enterprise Coworker包含串流媒體驗證技能，可檢查您在Edge
 
 ## 規劃、實作及驗證串流媒體實作
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510452/?captions=chi_hant&learn=on&enablevpops)
 
 ## 開始之前
 
