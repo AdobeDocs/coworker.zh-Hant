@@ -6,10 +6,10 @@ description: 瞭解CX Enterprise中的AI工具。 在CX Enterprise中使用AI來
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 7d6769679218c2f7f8d26aad30df051cbfeb54dc
+source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
 workflow-type: tm+mt
-source-wordcount: '427'
-ht-degree: 19%
+source-wordcount: '428'
+ht-degree: 20%
 ---
 
 # CX Enterprise Coworker {#content}
@@ -31,7 +31,7 @@ ht-degree: 19%
       - [關於分析資料](./chat/use-cases/data-insights/analytics-overview.md)
       - [開始分析資料](./chat/use-cases/data-insights/analytics-chat.md)
       - 智慧型實作與管理 {#intelligent-implementation-and-administration}
-        - [概覽](./chat/use-cases/data-insights/data-governance-and-validation.md)
+        - [概觀](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [規劃您的實作](./chat/use-cases/data-insights/implementation-guide.md)
         - [產生實施檢查清單](./chat/use-cases/data-insights/intelligent-checklist.md)
         - [升級時驗證AA至CJA資料](./chat/use-cases/data-insights/data-validation-aa-cja.md)
@@ -43,14 +43,14 @@ ht-degree: 19%
         - [偵測Experience Platform異常](./chat/use-cases/data-insights/anomaly-detection.md)
         - [加速資料深入分析](./chat/use-cases/data-insights/accelerate-data-insights.md)
       - 歷程分析 {#journey-analysis}
-        - [概覽](./chat/use-cases/data-insights/journey-analysis.md)
+        - [概觀](./chat/use-cases/data-insights/journey-analysis.md)
       - 對象和區段分析 {#audience-and-segment-analysis}
-        - [概觀](./chat/use-cases/data-insights/audience-and-segment-analysis.md)
+        - [概覽](./chat/use-cases/data-insights/audience-and-segment-analysis.md)
       - 業務績效 {#business-performance}
         - [概覽](./chat/use-cases/data-insights/business-performance.md)
         - [探索趨勢和根本原因](./chat/use-cases/data-insights/root-cause-analysis.md)
       - 內容績效 {#content-performance}
-        - [概覽](./chat/use-cases/data-insights/content-performance.md)
+        - [概觀](./chat/use-cases/data-insights/content-performance.md)
         - [提出關於內容的問題](./chat/use-cases/data-insights/ask-content-questions.md)
       - 行銷測量與歸因 {#marketing-measurement-and-attribution}
         - [概觀](./chat/use-cases/data-insights/marketing-measurement-and-attribution.md)
@@ -108,7 +108,7 @@ ht-degree: 19%
     - [管理組織的外掛程式](./customizations/plugins/manage-plugins-for-your-org.md)
   - 外部聯結器 {#external-connectors}
     - {hide-from-toc}[Amazon Ads](./customizations/external-connectors/amazon-ads.md)
-    - {hide-from-toc}[資料庫精靈](./customizations/external-connectors/databricks-genie.md)
+    - {hide-from-toc}[資料庫精靈One](./customizations/external-connectors/databricks-genie.md)
     - {hide-from-toc}[Google廣告](./customizations/external-connectors/google-ads.md)
     - {hide-from-toc}[Google BigQuery](./customizations/external-connectors/google-bigquery.md)
     - {hide-from-toc}[Google雲端儲存空間](./customizations/external-connectors/google-cloud-storage.md)
