@@ -1,18 +1,18 @@
 ---
 title: CX Enterprise Coworker 中的全球整備
-description: 瞭解 Adobe CX Enterprise Coworker 的語言支援和全球整備。探索支援的語言、交談行為和內容本地化。
+description: 瞭解 Adobe CX Enterprise Coworker 的語言支援和全球整備。 探索支援的語言、交談行為和內容本地化。
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 02b1c69b72e5f7523c95e25fdb9571ddd332931a
-workflow-type: ht
-source-wordcount: '1313'
-ht-degree: 100%
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
+workflow-type: tm+mt
+source-wordcount: '1325'
+ht-degree: 95%
 ---
 
 # 全球整備 {#global-readiness}
 
-以您支援的語言使用 Adobe CX Enterprise Coworker 與 Coworker 聊天互動，並為目標市場翻譯內容。全球整備涵蓋產品介面、多語言交談和內容本地化。
+以您支援的語言使用 Adobe CX Enterprise Coworker 與 Coworker 聊天互動，並為目標市場翻譯內容。 全球整備涵蓋產品介面、多語言交談和內容本地化。
 
 ## 全球整備能力 {#global-readiness-capabilities}
 
@@ -71,7 +71,7 @@ ht-degree: 100%
 - 日文
 - 韓文
 
-內容本地化有單獨的[支援語言清單](#supported-translation-languages)。 當您要求翻譯時，Coworker 會檢查支援的翻譯配對和地區設定變體。
+內容本地化有單獨的[支援語言清單](#supported-translation-languages)。 當您要求翻譯時，同事會檢查支援的來源和目標語言配對以及地區設定變體。
 
 ## 交談語言行為 {#conversation-language-behavior}
 
@@ -109,7 +109,7 @@ ht-degree: 100%
 
 使用「內容本地化」，透過日常語言提出要求，將純文字和 RTF 翻譯成一種或多種語言。 您的翻譯可以反映您品牌的風格、語氣和已核准的術語。 每個翻譯都包含品質分數來協助您檢閱。 翻譯要等到您接受後才會成為最終版本。
 
-您可以在一個交談中要求數個目標語言。 Coworker 會檢查語言配對，並在目標語言有數個變體時要求釐清。
+您可以在一個交談中要求數個目標語言。 Co-worker會檢查來源和目標語言配對，並在目標語言有數個變體時要求澄清。
 
 ### 支援的翻譯語言 {#supported-translation-languages}
 
@@ -137,7 +137,7 @@ ht-degree: 100%
 - 土耳其文
 - 烏克蘭文
 
-此清單適用於內容本地化，不適用於產品介面或 Coworker Chat 交談。 Coworker 會先檢查您要求的語言配對是否受支援，然後再進行翻譯。
+此清單適用於內容本地化，不適用於產品介面或 Coworker Chat 交談。 Co-worker會先檢查您要求的來源和目標語言配對是否受支援，然後再進行翻譯。
 
 ### 本地化設定檔 {#localization-profiles}
 
@@ -205,7 +205,7 @@ ht-degree: 100%
 
 1. 檢閱來源語言和目標變體，並回答任何說明性問題。
 
-   Coworker 會先檢查語言配對是否受支援，然後再進行翻譯。
+   Co-worker在翻譯之前會檢查來源和目標語言配對是否受支援。
 
 1. 告知 Coworker 是否要套用&#x200B;**[!UICONTROL 本地化設定檔]**，或在不套用設定檔的情況下翻譯。
 
