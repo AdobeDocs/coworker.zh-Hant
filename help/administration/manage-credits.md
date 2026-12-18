@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 477028ca0c75dc784c285cbf48ac4e327ed1006d
+source-git-commit: 49c92158a719cb3239bb0f34e52c2980a535a829
 workflow-type: tm+mt
 source-wordcount: '1436'
 ht-degree: 0%
@@ -34,8 +34,6 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 >[!NOTE]
 >
 >信用管理正在逐步推出。 如果您在&#x200B;**[!UICONTROL 管理員設定]**&#x200B;中未看到&#x200B;**[!UICONTROL 積分]**，表示貴組織尚未擁有該積分。
-
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
 
 ## 開始之前 {#before-you-begin}
 
@@ -65,8 +63,6 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 
    **[!UICONTROL 積分]**&#x200B;頁面開啟時有兩個標籤： **[!UICONTROL 總覽]**&#x200B;和&#x200B;**[!UICONTROL 配置]**。
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
-
 ## 檢視信用使用情況 {#view-credit-usage}
 
 使用狀況檢視來監視組織和每個使用者的耗用量。 使用資料會在兩小時內重新整理，因此最近的活動可能尚未顯示。
@@ -93,7 +89,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 已使用]**&#x200B;顯示所選期間使用的積分，並與上一個期間比較。 在&#x200B;**[!UICONTROL 年]**&#x200B;檢視中，此卡片也會顯示每日平均使用量。
    * 在&#x200B;**[!UICONTROL 月]**&#x200B;檢視中，**[!UICONTROL 本月]**&#x200B;剩餘顯示所選月剩餘的積分。
 
-   積分每年都會獲得授權。 在&#x200B;**[!UICONTROL 月]**&#x200B;和&#x200B;**[!UICONTROL 季]**&#x200B;檢視中，橫幅會說明每月金額為均分且只是建議，而不是限制。 使用橫幅來解譯所選期間的剩餘金額；它不代表信用額度。
+   積分每年都會獲得授權。 在&#x200B;**[!UICONTROL 月]**&#x200B;和&#x200B;**[!UICONTROL 季]**&#x200B;檢視中，橫幅會說明每月金額為均分且只是建議，而不是限制。 使用橫幅解譯所選期間的剩餘金額。 這不代表信用額度。
 
    在您的授權開始日期週年日重設的已耗用積分。 未使用的積分不會結轉。
 
@@ -113,7 +109,7 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 使用者]**&#x200B;顯示每個使用者的名稱和電子郵件地址。 按一下欄標題來排序表格。
    * **[!UICONTROL 本月積分]**&#x200B;顯示使用者本月使用的積分。
    * **[!UICONTROL 每月限制]**&#x200B;顯示使用者的限制，如果使用者是劐免的，則為&#x200B;**[!UICONTROL 無限制]**。
-   * 限制&#x200B;**的**%顯示使用者已使用限制的百分比，並帶有進度列。
+   * 限制&#x200B;]**的**[!UICONTROL %顯示使用者已使用限制的百分比，並帶有進度列。
    * **[!UICONTROL 狀態]**&#x200B;顯示使用者是&#x200B;**[!UICONTROL 使用中]**、**[!UICONTROL 非使用中]**，還是已達到限制（**[!UICONTROL 已達到]**&#x200B;限制）。
 
    表格上方的計數器顯示列出的使用者數，例如126個中的50個。 若要尋找使用者，請在&#x200B;**[!UICONTROL 搜尋]**&#x200B;中輸入名稱或電子郵件地址。
@@ -156,14 +152,10 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
    * **[!UICONTROL 自訂限制]：**&#x200B;輸入選取的使用者每個月可以花費的積分數。 例如，輸入100，將每個月選取的50位使用者限製為100個銷退折讓。 輸入0可讓使用者開啟Co-worker，但封鎖他們提交提示。
    * **[!UICONTROL 沒有限制]：**&#x200B;將選取的使用者排除在限制之外。 系統仍會追蹤其使用情形。 此選項適用於需要探索Co-worker功能的使用者，例如主管或管理員。
 
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
-
 1. 檢閱選取範圍的摘要。
 1. 按一下&#x200B;**[!UICONTROL 套用]**。
 
    使用者清單現在會顯示每個選定使用者的每月限制。
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
 
 ## 瞭解警示和限制 {#alerts-and-enforcement}
 
@@ -181,8 +173,6 @@ org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them u
 * 每週摘要會在星期一的09:00 UTC傳送。 它會顯示使用者人數達到其限制80%或以上，且數字為100%，沒有個人名稱。 您無法變更日期或時間。
 * 通知會轉至每個人在其通知偏好設定中選取的頻道。 使用者和管理員不會收到專屬電子郵件。
 * 組織層級的警示（例如，當整個組織達到其授權積分的80%時）尚未提供。
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 當使用者遭到封鎖時，他們可以開啟對話方塊，列出您組織的管理員及其姓名和電子郵件地址。 若要讓使用者繼續，[提高或移除其每月限制](#set-credit-limits)。
 
